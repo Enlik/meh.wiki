@@ -18,16 +18,16 @@ blocked:
 - prep. release notes (help wanted!)
 
 ISO test:
-boot
+- boot
     gnome
     kde
     mate
-l&f
+- l&f
     gnome
     (done) kde
        notes: it's a little slow on my computer but x and y said it's ok on their setups
     mate
-installer (simple, lvm, encryption)
+- installer (simple, lvm, encryption)
     gnome
     kde
     mate (NOTE! encryption disabled cuz reasons; info in release notes)
