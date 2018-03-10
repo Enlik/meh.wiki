@@ -19,18 +19,18 @@ blocked:
 
 ISO test:
 - boot
-    gnome
-    kde
-    mate
+    - gnome
+    - kde
+    - mate
 - l&f
-    gnome
-    (done) kde
+    - gnome
+    - (done) kde
        notes: it's a little slow on my computer but x and y said it's ok on their setups
-    mate
+    - mate
 - installer (simple, lvm, encryption)
-    gnome
-    kde
-    mate (NOTE! encryption disabled cuz reasons; info in release notes)
+    - gnome
+    - kde
+    - mate (NOTE! encryption disabled cuz reasons; info in release notes)
 
 
 general notes:
