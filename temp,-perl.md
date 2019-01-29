@@ -1,4 +1,4 @@
 - [X] linuxdoc
 - [X] need to add +grath to rrdtool
 - [X] need to "revert" change to munin and rebuilt
-- [ ] need to inject packages: mail-mta/courier mail-mta/exim net-mail/courier-imap sys-apps/moreutils sys-fs/zfs-kmod sys-kernel/gentoo-sources www-servers/apache (note there is injected and non-injected apache; plus the list can be reduced if there is a build time-only dep., to be checked) ----> needed: mail-mta/courier mail-mta/exim net-mail/courier-imap sys-apps/moreutils
+- [X] need to inject packages: mail-mta/courier mail-mta/exim net-mail/courier-imap sys-apps/moreutils sys-fs/zfs-kmod sys-kernel/gentoo-sources www-servers/apache (note there is injected and non-injected apache; plus the list can be reduced if there is a build time-only dep., to be checked) ----> needed: mail-mta/courier mail-mta/exim net-mail/courier-imap sys-apps/moreutils
